@@ -28,3 +28,6 @@ GitHub Actions validates the dataset and runs the analysis on pushes and pull re
 
 ## Data integrity
 **All records are synthetic.** No people were surveyed. The dataset is not representative of Bangladesh consumers and must not be used to make claims about actual brand preference, purchase behaviour or national market trends.
+
+## CV and interview preparation
+See [docs/cv-and-interview-notes.md](docs/cv-and-interview-notes.md) for accurate portfolio wording and interview explanations.
