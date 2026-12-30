@@ -1,0 +1,48 @@
+# Power BI DAX Measures — Consumer Behaviour
+
+Create a table named `ConsumerSurvey` from the Power Query file.
+
+```DAX
+Survey Records = COUNTROWS(ConsumerSurvey)
+
+Distinct Respondents = DISTINCTCOUNT(ConsumerSurvey[respondent_id])
+
+Average Monthly Purchase Frequency =
+AVERAGE(ConsumerSurvey[purchase_frequency_monthly])
+
+Median Price Sensitivity =
+MEDIAN(ConsumerSurvey[price_sensitivity_1_5])
+
+Median Brand Loyalty =
+MEDIAN(ConsumerSurvey[brand_loyalty_1_5])
+
+Median Switching Likelihood =
+MEDIAN(ConsumerSurvey[switch_likelihood_1_5])
+
+Promotion Driver Records =
+CALCULATE(
+    [Survey Records],
+    ConsumerSurvey[top_purchase_driver] = "Promotion"
+)
+
+Promotion Driver Share % =
+DIVIDE([Promotion Driver Records], [Survey Records], 0)
+
+Price Driver Records =
+CALCULATE(
+    [Survey Records],
+    ConsumerSurvey[top_purchase_driver] = "Price"
+)
+
+Price Driver Share % =
+DIVIDE([Price Driver Records], [Survey Records], 0)
+```
+
+## Recommended report pages
+1. Respondent profile: age and income distributions.
+2. Purchase drivers: driver distribution and shopping channel.
+3. Brand preference: first-considered brand by age and channel.
+4. Loyalty and switching: distributions of 1–5 ordinal responses.
+
+## Interpretation
+Use counts and percentages for categorical variables. For 1–5 ordinal items, show the full response distribution and median; do not treat the scale as a precise continuous measure. Avoid causal language and do not claim national representativeness.
