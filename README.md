@@ -36,3 +36,10 @@ Replace synthetic data with a consent-based survey. Use a clear screening questi
 
 ## Responsible interpretation
 A cross-sectional self-reported survey can describe stated preferences but cannot prove what caused a purchase or predict actual future behaviour. Treat 1–5 scales as ordinal; report distributions and medians, not only averages. Do not claim causation.
+## View the dashboard and analysis
+- [Open the HTML dashboard](dashboard/index.html)
+- [Read the analysis note](reports/analysis-note.md)
+- [Purchase driver summary](outputs/purchase-drivers.csv)
+- [Shopping channel summary](outputs/channel-distribution.csv)
+
+All dashboard figures and summaries are generated from synthetic demonstration records. They are not real survey findings.
