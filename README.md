@@ -2,19 +2,18 @@
 
 A portfolio research project demonstrating survey design and consumer insight analysis for brand, marketing and customer strategy roles.
 
-## Live dashboard
-- Interactive dashboard source: [dashboard/index.html](dashboard/index.html)
-- If GitHub Pages deployment succeeds, the public dashboard will be at: https://robiulrocky.github.io/Bangladesh-Consumer-Behaviour-Research/
+## Dashboard
+The interactive dashboard is included at [dashboard/index.html](dashboard/index.html). Download the file and open it in a modern browser, or run `python -m http.server 8000 --directory dashboard` and open `http://localhost:8000`. It includes filters for age, income band, shopping channel and first-considered brand.
 
 ## What's included
 - 150 synthetic respondent-like records.
-- Interactive HTML dashboard with filters for age, income band, shopping channel and first-considered brand.
+- Interactive HTML dashboard with filterable KPI cards, charts and records.
 - Python analysis and data validation scripts.
 - Power BI Power Query source, DAX measures, theme and setup guide.
-- Survey methodology, questionnaire, data dictionary and report template.
+- Survey methodology, data dictionary and report template.
 - Analysis note and exported summary CSVs.
 
-## Run locally
+## Run the analysis
 ```bash
 python -m pip install -r requirements.txt
 python src/validate_data.py
@@ -24,8 +23,8 @@ python src/analyze.py
 ## Power BI
 Follow [docs/power-bi-setup.md](docs/power-bi-setup.md). Power Query source is in `powerbi/ConsumerSurvey.pq`; DAX measures are in `powerbi/Measures.dax`.
 
+## Automated checks
+GitHub Actions validates the dataset and runs the analysis on pushes and pull requests. Generated output files are attached to successful workflow runs.
+
 ## Data integrity
 **All records are synthetic.** No people were surveyed. The dataset is not representative of Bangladesh consumers and must not be used to make claims about actual brand preference, purchase behaviour or national market trends.
-
-## Suggested business use case
-A properly recruited, consent-based survey can help explore purchase drivers, shopping channels, brand consideration and switching barriers. Follow the methodology guide before collecting real responses.
