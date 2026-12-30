@@ -1,0 +1,151 @@
+respondent_id,age_group,monthly_household_income_bdt,primary_shopping_channel,category,brand_considered_first,purchase_frequency_monthly,top_purchase_driver,price_sensitivity_1_5,brand_loyalty_1_5,switch_likelihood_1_5,main_switch_reason
+R001,25-34,60000+,Social commerce,Everyday consumer goods,Brand B,1,Quality,5,3,4,Promotion
+R002,45+,40000-59999,Social commerce,Everyday consumer goods,Brand B,6,Availability,5,3,1,Quality
+R003,45+,40000-59999,Supermarket,Everyday consumer goods,Brand B,5,Availability,4,4,3,Price
+R004,18-24,20000-39999,E-commerce,Everyday consumer goods,Brand C,8,Recommendation,1,1,3,Quality
+R005,35-44,Below 20000,Supermarket,Everyday consumer goods,Brand B,2,Price,1,3,1,Quality
+R006,18-24,60000+,E-commerce,Everyday consumer goods,Brand C,8,Promotion,5,4,2,Availability
+R007,25-34,40000-59999,Retail shop,Everyday consumer goods,No strong preference,2,Quality,2,3,4,Price
+R008,18-24,20000-39999,Retail shop,Everyday consumer goods,No strong preference,7,Quality,5,4,3,Quality
+R009,35-44,20000-39999,E-commerce,Everyday consumer goods,Brand B,4,Quality,4,2,3,Recommendation
+R010,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand C,3,Price,5,5,3,Availability
+R011,45+,40000-59999,E-commerce,Everyday consumer goods,Brand A,1,Quality,3,5,2,Availability
+R012,25-34,Below 20000,Supermarket,Everyday consumer goods,Brand B,4,Promotion,2,1,1,Quality
+R013,45+,60000+,Supermarket,Everyday consumer goods,Brand C,3,Quality,3,4,3,Promotion
+R014,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand B,8,Price,4,2,4,Price
+R015,25-34,Below 20000,Supermarket,Everyday consumer goods,Brand B,8,Price,4,4,2,Recommendation
+R016,35-44,20000-39999,Social commerce,Everyday consumer goods,Brand C,6,Price,5,4,2,Recommendation
+R017,25-34,20000-39999,Supermarket,Everyday consumer goods,Brand A,4,Availability,3,1,4,Availability
+R018,25-34,Below 20000,Retail shop,Everyday consumer goods,Brand C,6,Availability,2,4,1,Promotion
+R019,35-44,Below 20000,Social commerce,Everyday consumer goods,Brand B,2,Promotion,4,2,1,Promotion
+R020,35-44,60000+,Social commerce,Everyday consumer goods,Brand B,5,Recommendation,5,2,5,Recommendation
+R021,45+,60000+,Retail shop,Everyday consumer goods,Brand A,7,Price,5,4,5,Availability
+R022,45+,60000+,Social commerce,Everyday consumer goods,Brand C,3,Quality,1,3,3,Recommendation
+R023,45+,Below 20000,Social commerce,Everyday consumer goods,No strong preference,8,Availability,5,3,2,Availability
+R024,18-24,Below 20000,Retail shop,Everyday consumer goods,Brand B,1,Recommendation,1,2,1,Promotion
+R025,45+,60000+,Retail shop,Everyday consumer goods,Brand B,1,Availability,1,5,2,Availability
+R026,45+,20000-39999,E-commerce,Everyday consumer goods,No strong preference,5,Promotion,1,1,2,Recommendation
+R027,45+,Below 20000,Retail shop,Everyday consumer goods,No strong preference,7,Recommendation,2,3,3,Recommendation
+R028,45+,Below 20000,Supermarket,Everyday consumer goods,Brand A,6,Price,4,5,5,Availability
+R029,45+,Below 20000,Social commerce,Everyday consumer goods,Brand C,4,Availability,3,4,1,Quality
+R030,25-34,Below 20000,E-commerce,Everyday consumer goods,No strong preference,7,Promotion,4,3,3,Quality
+R031,45+,40000-59999,Supermarket,Everyday consumer goods,Brand A,3,Promotion,4,3,3,Quality
+R032,35-44,Below 20000,Retail shop,Everyday consumer goods,Brand C,2,Quality,5,4,5,Quality
+R033,45+,60000+,Retail shop,Everyday consumer goods,Brand A,3,Availability,4,4,2,Recommendation
+R034,25-34,60000+,Supermarket,Everyday consumer goods,Brand A,6,Promotion,3,1,3,Availability
+R035,18-24,40000-59999,Social commerce,Everyday consumer goods,No strong preference,3,Promotion,2,5,4,Availability
+R036,25-34,20000-39999,Retail shop,Everyday consumer goods,Brand B,8,Recommendation,4,4,4,Recommendation
+R037,25-34,20000-39999,Supermarket,Everyday consumer goods,Brand A,7,Promotion,1,4,5,Availability
+R038,45+,Below 20000,Retail shop,Everyday consumer goods,No strong preference,5,Price,3,5,4,Price
+R039,25-34,40000-59999,Retail shop,Everyday consumer goods,Brand A,3,Recommendation,2,3,2,Quality
+R040,25-34,40000-59999,Social commerce,Everyday consumer goods,No strong preference,8,Price,4,3,3,Availability
+R041,18-24,40000-59999,Supermarket,Everyday consumer goods,Brand A,3,Quality,1,5,2,Quality
+R042,45+,40000-59999,Retail shop,Everyday consumer goods,Brand A,4,Promotion,2,4,5,Promotion
+R043,18-24,20000-39999,Supermarket,Everyday consumer goods,Brand C,6,Price,2,5,3,Price
+R044,25-34,20000-39999,Retail shop,Everyday consumer goods,Brand C,4,Recommendation,2,3,3,Availability
+R045,18-24,60000+,Social commerce,Everyday consumer goods,Brand C,2,Price,4,5,2,Promotion
+R046,25-34,20000-39999,E-commerce,Everyday consumer goods,Brand C,4,Availability,5,2,5,Recommendation
+R047,35-44,20000-39999,Retail shop,Everyday consumer goods,No strong preference,8,Price,5,1,3,Availability
+R048,45+,60000+,Supermarket,Everyday consumer goods,No strong preference,5,Recommendation,3,2,2,Quality
+R049,25-34,20000-39999,Social commerce,Everyday consumer goods,Brand B,6,Promotion,5,5,3,Availability
+R050,18-24,20000-39999,Social commerce,Everyday consumer goods,Brand C,3,Price,3,4,1,Recommendation
+R051,35-44,Below 20000,Social commerce,Everyday consumer goods,No strong preference,8,Price,3,5,3,Price
+R052,18-24,40000-59999,Retail shop,Everyday consumer goods,Brand C,6,Recommendation,5,4,2,Promotion
+R053,35-44,40000-59999,Supermarket,Everyday consumer goods,No strong preference,5,Price,3,1,5,Availability
+R054,18-24,60000+,E-commerce,Everyday consumer goods,Brand A,1,Recommendation,3,4,4,Recommendation
+R055,18-24,60000+,E-commerce,Everyday consumer goods,Brand C,7,Quality,2,1,2,Promotion
+R056,18-24,Below 20000,E-commerce,Everyday consumer goods,No strong preference,3,Quality,2,2,3,Recommendation
+R057,25-34,40000-59999,Retail shop,Everyday consumer goods,Brand B,6,Promotion,5,1,3,Promotion
+R058,25-34,40000-59999,Social commerce,Everyday consumer goods,Brand C,7,Availability,5,1,3,Quality
+R059,45+,20000-39999,E-commerce,Everyday consumer goods,Brand C,7,Availability,2,2,3,Quality
+R060,25-34,20000-39999,Retail shop,Everyday consumer goods,No strong preference,6,Promotion,3,2,3,Promotion
+R061,18-24,20000-39999,Retail shop,Everyday consumer goods,Brand B,7,Price,3,3,1,Promotion
+R062,45+,Below 20000,Supermarket,Everyday consumer goods,Brand B,5,Price,3,2,5,Recommendation
+R063,45+,20000-39999,Social commerce,Everyday consumer goods,Brand B,6,Quality,5,2,1,Promotion
+R064,25-34,20000-39999,Retail shop,Everyday consumer goods,Brand C,3,Quality,1,5,5,Price
+R065,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand A,3,Price,4,1,1,Quality
+R066,35-44,20000-39999,E-commerce,Everyday consumer goods,Brand C,5,Quality,3,2,5,Quality
+R067,25-34,40000-59999,Social commerce,Everyday consumer goods,Brand A,6,Promotion,4,1,3,Quality
+R068,45+,Below 20000,Supermarket,Everyday consumer goods,No strong preference,1,Price,1,3,5,Quality
+R069,25-34,Below 20000,Social commerce,Everyday consumer goods,Brand C,6,Price,1,5,4,Availability
+R070,35-44,Below 20000,Supermarket,Everyday consumer goods,Brand B,1,Quality,4,3,2,Price
+R071,18-24,40000-59999,Supermarket,Everyday consumer goods,No strong preference,6,Price,4,5,3,Quality
+R072,35-44,60000+,Social commerce,Everyday consumer goods,Brand B,1,Quality,1,3,3,Promotion
+R073,25-34,20000-39999,Social commerce,Everyday consumer goods,Brand A,8,Availability,1,1,3,Promotion
+R074,25-34,20000-39999,Retail shop,Everyday consumer goods,Brand B,4,Recommendation,2,2,1,Recommendation
+R075,45+,40000-59999,E-commerce,Everyday consumer goods,Brand B,3,Promotion,5,1,3,Availability
+R076,45+,40000-59999,Social commerce,Everyday consumer goods,Brand C,5,Recommendation,2,5,3,Availability
+R077,25-34,60000+,Retail shop,Everyday consumer goods,Brand A,1,Availability,3,2,4,Promotion
+R078,18-24,60000+,E-commerce,Everyday consumer goods,Brand A,7,Promotion,2,5,4,Quality
+R079,25-34,Below 20000,Social commerce,Everyday consumer goods,Brand B,1,Recommendation,1,3,4,Price
+R080,45+,60000+,Supermarket,Everyday consumer goods,Brand C,5,Price,1,1,4,Quality
+R081,25-34,60000+,Retail shop,Everyday consumer goods,Brand C,2,Availability,2,2,5,Availability
+R082,25-34,Below 20000,Supermarket,Everyday consumer goods,Brand B,3,Promotion,4,4,4,Promotion
+R083,35-44,60000+,Supermarket,Everyday consumer goods,No strong preference,2,Recommendation,1,5,3,Promotion
+R084,25-34,60000+,Retail shop,Everyday consumer goods,Brand A,2,Quality,3,3,5,Promotion
+R085,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand B,5,Quality,2,5,4,Recommendation
+R086,18-24,20000-39999,E-commerce,Everyday consumer goods,Brand B,2,Availability,2,1,5,Price
+R087,18-24,40000-59999,E-commerce,Everyday consumer goods,Brand B,2,Promotion,5,4,4,Recommendation
+R088,45+,Below 20000,Social commerce,Everyday consumer goods,No strong preference,6,Recommendation,5,2,3,Availability
+R089,18-24,60000+,Retail shop,Everyday consumer goods,Brand A,8,Promotion,2,3,5,Price
+R090,18-24,60000+,Supermarket,Everyday consumer goods,Brand B,7,Recommendation,5,1,4,Availability
+R091,18-24,40000-59999,Retail shop,Everyday consumer goods,No strong preference,1,Price,4,2,3,Promotion
+R092,45+,40000-59999,Social commerce,Everyday consumer goods,Brand C,1,Price,1,4,2,Quality
+R093,18-24,60000+,Supermarket,Everyday consumer goods,Brand B,2,Availability,3,5,4,Price
+R094,45+,60000+,E-commerce,Everyday consumer goods,Brand C,3,Price,1,4,3,Recommendation
+R095,45+,20000-39999,Retail shop,Everyday consumer goods,No strong preference,2,Availability,5,4,3,Price
+R096,25-34,20000-39999,Supermarket,Everyday consumer goods,No strong preference,7,Availability,4,1,2,Availability
+R097,35-44,40000-59999,Supermarket,Everyday consumer goods,Brand B,4,Availability,3,5,2,Availability
+R098,25-34,Below 20000,E-commerce,Everyday consumer goods,Brand C,3,Availability,2,2,1,Availability
+R099,35-44,60000+,Retail shop,Everyday consumer goods,Brand B,5,Recommendation,5,4,1,Availability
+R100,45+,40000-59999,E-commerce,Everyday consumer goods,Brand C,3,Promotion,1,1,2,Price
+R101,45+,20000-39999,Social commerce,Everyday consumer goods,No strong preference,1,Promotion,4,2,3,Price
+R102,25-34,20000-39999,Retail shop,Everyday consumer goods,Brand C,4,Quality,3,5,1,Availability
+R103,25-34,60000+,Supermarket,Everyday consumer goods,Brand A,2,Price,3,4,1,Availability
+R104,35-44,40000-59999,Retail shop,Everyday consumer goods,No strong preference,3,Availability,2,1,3,Availability
+R105,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand B,5,Recommendation,5,3,1,Promotion
+R106,45+,40000-59999,E-commerce,Everyday consumer goods,Brand B,2,Promotion,5,1,3,Quality
+R107,45+,40000-59999,Social commerce,Everyday consumer goods,No strong preference,8,Recommendation,4,2,4,Recommendation
+R108,35-44,20000-39999,Supermarket,Everyday consumer goods,Brand C,7,Quality,2,3,2,Price
+R109,35-44,Below 20000,E-commerce,Everyday consumer goods,Brand C,3,Promotion,5,2,2,Promotion
+R110,18-24,60000+,E-commerce,Everyday consumer goods,Brand A,1,Promotion,2,3,1,Quality
+R111,35-44,20000-39999,Supermarket,Everyday consumer goods,No strong preference,3,Price,3,2,1,Promotion
+R112,18-24,60000+,Social commerce,Everyday consumer goods,Brand C,2,Promotion,1,2,3,Quality
+R113,35-44,40000-59999,Social commerce,Everyday consumer goods,Brand B,3,Recommendation,4,3,3,Price
+R114,35-44,60000+,Retail shop,Everyday consumer goods,Brand C,7,Price,1,2,4,Price
+R115,25-34,60000+,Retail shop,Everyday consumer goods,Brand B,3,Promotion,5,3,1,Promotion
+R116,35-44,20000-39999,Supermarket,Everyday consumer goods,Brand B,5,Availability,5,3,1,Promotion
+R117,45+,Below 20000,Social commerce,Everyday consumer goods,No strong preference,5,Availability,4,1,4,Price
+R118,25-34,60000+,E-commerce,Everyday consumer goods,No strong preference,5,Price,1,4,3,Promotion
+R119,35-44,60000+,Retail shop,Everyday consumer goods,Brand C,6,Availability,1,2,5,Quality
+R120,45+,40000-59999,Retail shop,Everyday consumer goods,No strong preference,3,Availability,2,1,1,Availability
+R121,35-44,20000-39999,E-commerce,Everyday consumer goods,Brand A,5,Availability,2,1,2,Promotion
+R122,25-34,Below 20000,E-commerce,Everyday consumer goods,Brand C,3,Quality,4,3,1,Price
+R123,18-24,Below 20000,E-commerce,Everyday consumer goods,Brand A,3,Promotion,1,5,3,Availability
+R124,45+,Below 20000,Social commerce,Everyday consumer goods,No strong preference,1,Promotion,3,5,3,Promotion
+R125,45+,40000-59999,Social commerce,Everyday consumer goods,Brand C,8,Promotion,2,3,2,Quality
+R126,25-34,Below 20000,E-commerce,Everyday consumer goods,Brand B,6,Availability,3,1,4,Price
+R127,45+,20000-39999,E-commerce,Everyday consumer goods,Brand B,4,Promotion,1,4,4,Recommendation
+R128,35-44,Below 20000,Social commerce,Everyday consumer goods,Brand C,7,Promotion,1,2,2,Promotion
+R129,45+,Below 20000,Supermarket,Everyday consumer goods,Brand C,7,Price,2,4,4,Availability
+R130,45+,60000+,E-commerce,Everyday consumer goods,Brand A,6,Recommendation,1,3,3,Recommendation
+R131,25-34,60000+,Social commerce,Everyday consumer goods,No strong preference,1,Price,4,1,5,Promotion
+R132,18-24,Below 20000,Social commerce,Everyday consumer goods,No strong preference,1,Promotion,3,1,1,Quality
+R133,45+,20000-39999,Social commerce,Everyday consumer goods,Brand B,4,Price,2,5,1,Price
+R134,35-44,40000-59999,Supermarket,Everyday consumer goods,Brand A,8,Availability,1,2,1,Promotion
+R135,25-34,60000+,E-commerce,Everyday consumer goods,Brand A,2,Price,2,4,3,Quality
+R136,18-24,Below 20000,Retail shop,Everyday consumer goods,Brand A,6,Price,2,2,3,Promotion
+R137,25-34,20000-39999,E-commerce,Everyday consumer goods,Brand A,2,Promotion,4,1,4,Quality
+R138,45+,20000-39999,Social commerce,Everyday consumer goods,Brand A,1,Price,4,2,3,Promotion
+R139,35-44,60000+,Supermarket,Everyday consumer goods,Brand A,1,Quality,3,5,5,Availability
+R140,35-44,20000-39999,Supermarket,Everyday consumer goods,Brand C,3,Promotion,5,3,3,Quality
+R141,25-34,Below 20000,E-commerce,Everyday consumer goods,Brand C,1,Quality,1,5,4,Availability
+R142,45+,20000-39999,Retail shop,Everyday consumer goods,Brand A,4,Price,4,2,1,Availability
+R143,25-34,40000-59999,Supermarket,Everyday consumer goods,Brand A,4,Quality,1,1,2,Price
+R144,25-34,20000-39999,E-commerce,Everyday consumer goods,Brand B,7,Promotion,5,2,3,Availability
+R145,45+,Below 20000,E-commerce,Everyday consumer goods,Brand B,4,Recommendation,2,1,4,Promotion
+R146,18-24,40000-59999,Supermarket,Everyday consumer goods,Brand B,5,Promotion,4,3,4,Quality
+R147,18-24,40000-59999,E-commerce,Everyday consumer goods,No strong preference,1,Quality,5,5,5,Quality
+R148,18-24,60000+,E-commerce,Everyday consumer goods,No strong preference,7,Promotion,5,2,1,Price
+R149,25-34,60000+,Supermarket,Everyday consumer goods,No strong preference,8,Availability,3,1,5,Availability
+R150,35-44,40000-59999,Retail shop,Everyday consumer goods,Brand B,1,Availability,4,5,5,Promotion
