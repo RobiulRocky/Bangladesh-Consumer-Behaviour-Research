@@ -1,45 +1,31 @@
-# Consumer Behaviour & Brand Growth Research — Bangladesh
+# Bangladesh Consumer Behaviour Research
 
-A portfolio research project showing how a consumer survey can be structured, cleaned and analyzed to inform brand positioning, customer retention and marketing decisions.
+A portfolio research project demonstrating survey design and consumer insight analysis for brand, marketing and customer strategy roles.
 
-## Research questions
-1. Which purchase drivers are most frequently reported?
-2. How do brand preference and shopping channels vary across respondent groups?
-3. What is the distribution of self-reported brand loyalty and switching likelihood?
-4. Which reasons are most commonly selected for switching?
+## Live dashboard
+- Interactive dashboard source: [dashboard/index.html](dashboard/index.html)
+- If GitHub Pages deployment succeeds, the public dashboard will be at: https://robiulrocky.github.io/Bangladesh-Consumer-Behaviour-Research/
 
-## Dataset and integrity
-- `data/consumer_survey_synthetic.csv`: 150 fictional respondent records.
-- **This is synthetic demonstration data, not a real survey and not representative of Bangladesh consumers.** No actual people were surveyed.
-- Income bands and response values are illustrative; the file contains no personally identifying information.
+## What's included
+- 150 synthetic respondent-like records.
+- Interactive HTML dashboard with filters for age, income band, shopping channel and first-considered brand.
+- Python analysis and data validation scripts.
+- Power BI Power Query source, DAX measures, theme and setup guide.
+- Survey methodology, questionnaire, data dictionary and report template.
+- Analysis note and exported summary CSVs.
 
-## Scale definitions
-- Price sensitivity, brand loyalty and switching likelihood: ordinal 1–5 responses.
-- Purchase frequency: illustrative number of purchases per month.
-- Categorical fields are simulated and should not be interpreted as market estimates.
-
-## Run analysis
+## Run locally
 ```bash
 python -m pip install -r requirements.txt
+python src/validate_data.py
 python src/analyze.py
 ```
-Outputs are saved in `outputs/`.
 
-## Recommended research extension
-Replace synthetic data with a consent-based survey. Use a clear screening question, define one product category, avoid leading questions, pilot the form, and document recruitment method, field dates and sample limitations. Aim for a balanced sample across age and income groups, but do not claim national representativeness from convenience sampling.
+## Power BI
+Follow [docs/power-bi-setup.md](docs/power-bi-setup.md). Power Query source is in `powerbi/ConsumerSurvey.pq`; DAX measures are in `powerbi/Measures.dax`.
 
-## Suggested Power BI pages
-- Respondent Profile
-- Purchase Drivers & Channels
-- Brand Preference
-- Loyalty & Switching
+## Data integrity
+**All records are synthetic.** No people were surveyed. The dataset is not representative of Bangladesh consumers and must not be used to make claims about actual brand preference, purchase behaviour or national market trends.
 
-## Responsible interpretation
-A cross-sectional self-reported survey can describe stated preferences but cannot prove what caused a purchase or predict actual future behaviour. Treat 1–5 scales as ordinal; report distributions and medians, not only averages. Do not claim causation.
-## View the dashboard and analysis
-- [Open the HTML dashboard](dashboard/index.html)
-- [Read the analysis note](reports/analysis-note.md)
-- [Purchase driver summary](outputs/purchase-drivers.csv)
-- [Shopping channel summary](outputs/channel-distribution.csv)
-
-All dashboard figures and summaries are generated from synthetic demonstration records. They are not real survey findings.
+## Suggested business use case
+A properly recruited, consent-based survey can help explore purchase drivers, shopping channels, brand consideration and switching barriers. Follow the methodology guide before collecting real responses.
