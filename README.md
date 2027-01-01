@@ -14,14 +14,11 @@ The intended interactive dashboard is built in **Microsoft Excel** using **Power
 ## Dashboard preview
 
 <!-- Replace these placeholders with committed screenshots before sharing the repository with recruiters. -->
-![Excel dashboard overview](images/excel-dashboard-overview.png)
-*Placeholder: add a screenshot of the Excel dashboard overview.*
+**Screenshot placeholders (files not yet committed):**
+- `images/excel-dashboard-overview.png` — dashboard overview.
+- `images/excel-dashboard-segmentation.png` — segment analysis and slicer interactions.
 
-![Excel dashboard segmentation](images/excel-dashboard-segmentation.png)
-*Placeholder: add a screenshot showing segment analysis and slicers.*
-
-**Workbook:** [Excel consumer behaviour dashboard](excel/Consumer_Behaviour_Dashboard.xlsx)  
-If the workbook link is not yet available, the final `.xlsx` file has not been committed to this repository. Add the reviewed workbook at the path above before describing the Excel dashboard as downloadable.
+**Workbook status:** No `.xlsx` file is currently committed. The intended path is `excel/Consumer_Behaviour_Dashboard.xlsx`; add the tested workbook before sharing it as a downloadable Excel dashboard.
 
 ## Dataset and survey methodology
 
